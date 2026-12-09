@@ -678,3 +678,7 @@ button.card-header:focus-visible{outline:2px solid var(--gold);outline-offset:-2
 }
 
 .brand-img{width:38px;height:38px;border-radius:10px;display:block;flex:none}
+
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#0a1f14;padding:.8rem 1.2rem;z-index:99;border-radius:0 0 10px 0;font-weight:700;font-size:.9rem}
+.skip:focus{left:0}
+#conteudo:focus{outline:none}
