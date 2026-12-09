@@ -50,7 +50,7 @@ test('todas tem titulo/teses/oportunidade/plano e tags conhecidas', () => {
 
 test('detailUrl nos cards detalhados, com arquivos existentes e rotulo Ver Mais', () => {
   const comDetalhe = oportunidades.filter((o) => o.detailUrl);
-  assert.deepEqual([...comDetalhe.map((o) => o.id)], [1, 9, 10, 11, 12, 19, 22, 29, 31, 39, 44, 53, 54, 55, 57, 58, 59, 60]);
+  assert.deepEqual([...comDetalhe.map((o) => o.id)], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 29, 31, 39, 44, 53, 54, 55, 57, 58, 59, 60]);
   for (const op of comDetalhe) assert.ok(existsSync(new URL(op.detailUrl, raiz)), op.detailUrl);
   for (const op of comDetalhe) {
     if (op.id !== 22) assert.equal(op.detailLabel, 'Ver Mais', `rotulo do id ${op.id}`);
