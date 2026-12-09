@@ -20,10 +20,10 @@ checar("detailLabel" in app and '"Ver Mais"' in app, "card 1 com link Ver Mais (
 checar(os.path.isfile(os.path.join(REPO, "oportunidade-01.html")), "pagina oportunidade-01.html existe")
 pag01 = ler("oportunidade-01.html")
 checar("LC 224/2025" in pag01 and "vNFTot" not in pag01 and "oncontextmenu" not in pag01, "pagina 01 da LC 224/2025 sem bloqueios")
-_ids_detalhe = [9, 10, 11, 12, 19, 29, 31, 39, 44, 53, 54, 55, 57, 58, 59, 60]
+_ids_detalhe = list(range(1, 61))
 checar(all(os.path.isfile(os.path.join(REPO, f"oportunidade-{i:02d}.html")) for i in _ids_detalhe),
-       "paginas detalhadas dos 16 cards existem")
-checar(app.count('"detailLabel":"Ver Mais"') >= 16, "16 cards com detailLabel Ver Mais")
+       "paginas detalhadas dos 60 cards existem")
+checar(app.count('"detailLabel":"Ver Mais"') == 60, "60 cards com detailLabel Ver Mais")
 checar("https://fonts.googleapis.com" not in html and "https://fonts.googleapis.com" not in p22, "fontes locais nas duas paginas")
 versoes = set(re.findall(r'(?:styles\.css|app\.js|logo\.svg|favicon\.svg)\?v=([\w.-]+)', html)) | {re.search(r'<meta name="asset-v" content="([\w.-]+)"', html).group(1)}
 swv = re.search(r'const VERSION = "([\w.-]+)"', sw).group(1)
