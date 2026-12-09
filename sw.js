@@ -9,6 +9,7 @@ const CORE = [
   "styles.css?v=" + VERSION,
   "app.js?v=" + VERSION,
   "oportunidade-22.html",
+  "oportunidade-01.html",
   "assets/fonts/inter-latin.woff2",
   "assets/fonts/playfair-display-var.woff2",
   "site.webmanifest",

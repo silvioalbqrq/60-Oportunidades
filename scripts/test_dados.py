@@ -16,6 +16,10 @@ checar(html.count('aria-pressed=') >= 8 and 'setAttribute("aria-pressed"' in app
 checar('id="liveCount"' in html and 'aria-live="polite"' in html, "contador em regiao viva")
 checar('aria-expanded="false"' in html and 'aria-controls="mainNav"' in html, "menu com aria-expanded/controls")
 checar("noindex" not in html, "sem noindex")
+checar("detailLabel" in app and '"Ver Mais"' in app, "card 1 com link Ver Mais (detailLabel)")
+checar(os.path.isfile(os.path.join(REPO, "oportunidade-01.html")), "pagina oportunidade-01.html existe")
+pag01 = ler("oportunidade-01.html")
+checar("LC 224/2025" in pag01 and "vNFTot" not in pag01 and "oncontextmenu" not in pag01, "pagina 01 da LC 224/2025 sem bloqueios")
 checar("https://fonts.googleapis.com" not in html and "https://fonts.googleapis.com" not in p22, "fontes locais nas duas paginas")
 versoes = set(re.findall(r'(?:styles\.css|app\.js|logo\.svg|favicon\.svg)\?v=([\w.-]+)', html)) | {re.search(r'<meta name="asset-v" content="([\w.-]+)"', html).group(1)}
 swv = re.search(r'const VERSION = "([\w.-]+)"', sw).group(1)
