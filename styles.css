@@ -666,3 +666,15 @@ body {
   transform: translateY(-1px);
   box-shadow: 0 6px 18px rgba(212, 168, 75, 0.35);
 }
+
+@font-face{font-family:'Inter';src:url('assets/fonts/inter-latin.woff2') format('woff2-variations');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('assets/fonts/playfair-display-var.woff2') format('woff2-variations');font-weight:400 900;font-style:normal;font-display:swap}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+button.card-header{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.card-header:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { transition: none !important; animation: none !important; }
+}
+
+.brand-img{width:38px;height:38px;border-radius:10px;display:block;flex:none}

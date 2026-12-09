@@ -9,11 +9,16 @@ Site estático com oportunidades tributárias para economia e recuperação de c
 - Busca e filtros por tributo (PIS/COFINS, ICMS, IRPJ/CSLL, Previdenciário, IPI, IBS/CBS etc.)
 - Layout responsivo
 
-## Proteção
+## Sem bloqueios
 
-- Menu de contexto (botão direito) desabilitado
-- Atalhos de código-fonte (Ctrl+U, Ctrl+S, F12, DevTools) bloqueados
-- Texto **visível** nos cards permanece selecionável e copiável
+O site **não** bloqueia clique direito, atalhos do navegador (Ctrl+U/F12) nem seleção de texto — conteúdo copiável e inspecionável normalmente (os bloqueios antigos, inclusive o `debugger` periódico, foram removidos).
+
+## Testes
+
+```bash
+node --test test/            # 60 oportunidades (ids/tags/detailUrl) + ausência de bloqueios
+python scripts/test_dados.py # estrutural (main único, aria-pressed/expanded, versão única)
+```
 
 ## Publicar no GitHub Pages
 

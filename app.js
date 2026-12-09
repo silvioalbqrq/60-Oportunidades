@@ -63,22 +63,9 @@ const _0x=(()=>{const a=[
 ];
 return a;})();
 
-/* Proteção básica contra inspeção e atalhos de código-fonte.
-   O texto visível nos cards permanece selecionável e copiável. */
-(function(){
-  document.addEventListener("contextmenu",function(e){e.preventDefault();},false);
-  document.addEventListener("keydown",function(e){
-    if(e.key==="F12"){e.preventDefault();return false;}
-    if(e.ctrlKey&&e.shiftKey&&(e.key==="I"||e.key==="J"||e.key==="C")){e.preventDefault();return false;}
-    if(e.ctrlKey&&(e.key==="u"||e.key==="U"||e.key==="s"||e.key==="S")){e.preventDefault();return false;}
-  },false);
-  setInterval(function(){
-    var d=new Date();
-    (function(){})["constructor"]("debugger")["call"]();
-  },1200);
-})();
 
 const oportunidades=_0x;
+function semAcento(s){return (s||'').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
 const grid=document.getElementById("cardsGrid");
 const searchInput=document.getElementById("searchInput");
 const noResults=document.getElementById("noResults");
@@ -87,6 +74,8 @@ let currentFilter="all";
 
 function renderCards(list){
   grid.innerHTML="";
+  const liveCount=document.getElementById("liveCount");
+  if(liveCount) liveCount.textContent = list.length===0 ? "Nenhuma oportunidade encontrada" : list.length+" oportunidades exibidas";
   if(list.length===0){noResults.hidden=false;return;}
   noResults.hidden=true;
   list.forEach(function(op){
@@ -98,11 +87,11 @@ function renderCards(list){
     const oppHtml=op.oportunidade?'<div class="card-section"><h4>Oportunidade</h4><p>'+op.oportunidade+"</p></div>":"";
     const planoHtml=(op.plano&&op.plano.length)?'<div class="card-section"><h4>Plano de Ação</h4><ul>'+op.plano.map(function(p){return "<li>"+p+"</li>";}).join("")+"</ul></div>":"";
     const detailHtml=op.detailUrl?'<div class="card-section card-detail-cta"><a class="btn-detail" href="'+op.detailUrl+'" target="_blank" rel="noopener">Ver planejamento completo →</a></div>':"";
-    card.innerHTML='<div class="card-header"><div class="card-num">#'+String(op.id).padStart(2,"0")+'</div><div class="card-title-wrap"><h3 class="card-title">'+op.titulo+'</h3><div class="card-tags">'+tagsHtml+'</div></div><svg class="card-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div><div class="card-body"><div class="card-body-inner">'+tesesHtml+oppHtml+planoHtml+detailHtml+"</div></div>";
+    card.innerHTML='<button type="button" class="card-header" aria-expanded="false"><div class="card-num">#'+String(op.id).padStart(2,"0")+'</div><div class="card-title-wrap"><h3 class="card-title">'+op.titulo+'</h3><div class="card-tags">'+tagsHtml+'</div></div><svg class="card-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><div class="card-body"><div class="card-body-inner">'+tesesHtml+oppHtml+planoHtml+detailHtml+"</div></div>";
     card.querySelector(".card-header").addEventListener("click",function(){
       const wasOpen=card.classList.contains("open");
-      document.querySelectorAll(".card.open").forEach(function(c){c.classList.remove("open");});
-      if(!wasOpen)card.classList.add("open");
+      document.querySelectorAll(".card.open").forEach(function(c){c.classList.remove("open"); const hd=c.querySelector(".card-header"); if(hd)hd.setAttribute("aria-expanded","false");});
+      if(!wasOpen){card.classList.add("open"); this.setAttribute("aria-expanded","true");}
     });
     var detailBtn=card.querySelector(".btn-detail");
     if(detailBtn){
@@ -113,14 +102,14 @@ function renderCards(list){
 }
 
 function applyFilters(){
-  const q=searchInput.value.trim().toLowerCase();
+  const q=semAcento(searchInput.value.trim());
   let filtered=oportunidades;
   if(currentFilter!=="all"){filtered=filtered.filter(function(op){return op.tags.includes(currentFilter);});}
   if(q){
     filtered=filtered.filter(function(op){
-      return op.titulo.toLowerCase().includes(q)||
-        (op.oportunidade&&op.oportunidade.toLowerCase().includes(q))||
-        (op.teses&&op.teses.some(function(t){return t.toLowerCase().includes(q);}))||
+      return semAcento(op.titulo).includes(q)||
+        (op.oportunidade&&semAcento(op.oportunidade).includes(q))||
+        (op.teses&&op.teses.some(function(t){return semAcento(t).includes(q);}))||
         op.tags.some(function(t){return t.includes(q);});
     });
   }
@@ -131,17 +120,30 @@ searchInput.addEventListener("input",applyFilters);
 filterChips.addEventListener("click",function(e){
   const btn=e.target.closest(".chip");
   if(!btn)return;
-  filterChips.querySelectorAll(".chip").forEach(function(c){c.classList.remove("active");});
-  btn.classList.add("active");
+  filterChips.querySelectorAll(".chip").forEach(function(c){c.classList.remove("active");c.setAttribute("aria-pressed","false");});
+  btn.classList.add("active");btn.setAttribute("aria-pressed","true");
   currentFilter=btn.dataset.filter;
   applyFilters();
 });
 
 const menuToggle=document.getElementById("menuToggle");
 const nav=document.querySelector(".nav");
-menuToggle.addEventListener("click",function(){nav.classList.toggle("open");});
+menuToggle.addEventListener("click",function(){menuToggle.setAttribute("aria-expanded",String(nav.classList.toggle("open")));});
 document.querySelectorAll(".nav a").forEach(function(a){
-  a.addEventListener("click",function(){nav.classList.remove("open");});
+  a.addEventListener("click",function(){nav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");});
 });
 
 renderCards(oportunidades);
+
+/* Service worker ocioso (pos-load): offline e extra, nao compete com a abertura. */
+if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+  const registrarSW = () => {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(() => navigator.serviceWorker.register('sw.js').catch(() => {}), { timeout: 4000 });
+    } else {
+      setTimeout(() => navigator.serviceWorker.register('sw.js').catch(() => {}), 1500);
+    }
+  };
+  if (document.readyState === 'complete') registrarSW();
+  else window.addEventListener('load', registrarSW, { once: true });
+}

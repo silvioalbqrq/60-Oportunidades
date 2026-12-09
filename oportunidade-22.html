@@ -6,10 +6,12 @@
   <meta name="description" content="Planejamento Estratégico: Equiparação Hospitalar e Redução de IRPJ/CSLL para Clínicas e Serviços de Saúde" />
   <meta name="robots" content="noindex, nofollow" />
   <title>#22 Equiparação Hospitalar | +60 Oportunidades</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261209-01">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css?v=20261209-01" />
   <style>
     .detail-page { padding: 2.5rem 0 4rem; min-height: 100vh; }
     .detail-header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(212, 168, 75, 0.2); }
@@ -53,16 +55,16 @@
     }
   </style>
 </head>
-<body oncontextmenu="return false;" ondragstart="return false;">
+<body>
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo"><span class="logo-plus">+</span>60 Oportunidades</a>
-      <nav class="nav">
+      <a href="index.html" class="logo"><img class="brand-img" src="logo.svg?v=20261209-01" width="38" height="38" alt="">60 Oportunidades</a>
+      <nav class="nav" id="mainNav">
         <a href="index.html#intro">Intro</a>
         <a href="index.html#oportunidades">Oportunidades</a>
         <a href="index.html#contato">Contato</a>
       </nav>
-      <button class="menu-toggle" aria-label="Menu" id="menuToggle"><span></span><span></span><span></span></button>
+      <button type="button" class="menu-toggle" aria-label="Menu" id="menuToggle" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
     </div>
   </header>
   <main class="detail-page">
@@ -205,16 +207,10 @@
   </main>
   <script>
     (function () {
-      document.addEventListener("contextmenu", function (e) { e.preventDefault(); }, false);
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "F12") { e.preventDefault(); return false; }
-        if (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J" || e.key === "C")) { e.preventDefault(); return false; }
-        if (e.ctrlKey && (e.key === "u" || e.key === "U" || e.key === "s" || e.key === "S")) { e.preventDefault(); return false; }
-      }, false);
       var menuToggle = document.getElementById("menuToggle");
       var nav = document.querySelector(".nav");
       if (menuToggle && nav) {
-        menuToggle.addEventListener("click", function () { nav.classList.toggle("open"); });
+        menuToggle.addEventListener("click", function () { menuToggle.setAttribute("aria-expanded", String(nav.classList.toggle("open"))); });
       }
     })();
   </script>
