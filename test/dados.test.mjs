@@ -48,11 +48,13 @@ test('todas tem titulo/teses/oportunidade/plano e tags conhecidas', () => {
   }
 });
 
-test('detailUrl nos ids 1 e 22, com arquivos existentes e rotulo do id 1', () => {
+test('detailUrl nos cards detalhados, com arquivos existentes e rotulo Ver Mais', () => {
   const comDetalhe = oportunidades.filter((o) => o.detailUrl);
-  assert.deepEqual([...comDetalhe.map((o) => o.id)], [1, 22]);
+  assert.deepEqual([...comDetalhe.map((o) => o.id)], [1, 9, 10, 11, 12, 19, 22, 29, 31, 39, 44, 53, 54, 55, 57, 58, 59, 60]);
   for (const op of comDetalhe) assert.ok(existsSync(new URL(op.detailUrl, raiz)), op.detailUrl);
-  assert.equal(oportunidades[0].detailLabel, 'Ver Mais');
+  for (const op of comDetalhe) {
+    if (op.id !== 22) assert.equal(op.detailLabel, 'Ver Mais', `rotulo do id ${op.id}`);
+  }
   const pag1 = ler('oportunidade-01.html');
   assert.ok(pag1.includes('LC 224/2025'), 'pagina 01 deve tratar da LC 224/2025');
   assert.ok(!pag1.includes('oncontextmenu'), 'pagina 01 sem bloqueio de clique direito');
