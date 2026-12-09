@@ -1,6 +1,6 @@
 /* Service worker — cache do shell para uso offline (conteudo extra entra em runtime).
    Ao publicar uma nova versão, atualize VERSION junto com <meta name="asset-v">. */
-const VERSION = "20261209-01";
+const VERSION = "20261209-02";
 const SHELL = `oportunidades-shell-${VERSION}`;
 
 const CORE = [
