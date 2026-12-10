@@ -34,6 +34,10 @@
     .article td { padding: 0.75rem 1rem; color: var(--text-muted); border-bottom: 1px solid rgba(255, 255, 255, 0.05); vertical-align: top; }
     .article tr:last-child td { border-bottom: none; }
     .article td strong { color: var(--white); }
+    .article blockquote { margin: 1.25rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--gold); background: var(--bg-card); border-radius: 0 var(--radius) var(--radius) 0; }
+    .article blockquote p { margin: 0; font-style: italic; }
+    .article .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; border-radius: var(--radius); }
+    .article .table-wrap table { margin: 0; min-width: 560px; }
     .highlight-box { background: var(--bg-card); border: 1px solid rgba(212, 168, 75, 0.22); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.15rem 1.35rem; margin: 1.5rem 0; }
     .highlight-box p { margin-bottom: 0.5rem; }
     .highlight-box p:last-child { margin-bottom: 0; }
@@ -76,36 +80,87 @@
       </header>
       <article class="article">
         <h2>1. A decisão de outubro de 2026</h2>
-O STF concluiu em <strong>21/10/2026</strong> o julgamento do <strong>RE 592.616 (Tema 118 da repercussão geral)</strong>: por maioria, decidiu que o <strong>ISS não integra a base de cálculo do PIS e da Cofins</strong>, porque o valor arrecadado a esse título pertence ao município/DF e apenas transita pelo patrimônio do prestador, sem caráter de definitividade — mesma lógica do Tema 69 (ICMS). A tese fixada foi: <em>“O valor correspondente ao ISS não integra a base de cálculo das contribuições sociais referentes ao PIS e à COFINS, pelo fato de o ISS qualificar-se como simples ingresso financeiro que meramente transita, sem qualquer caráter de definitividade, pelo patrimônio e pela contabilidade do contribuinte, sob pena de transgressão ao art. 195, I, ‘b’, da Constituição.”</em>
-        <h2>2. Dispositivos para verificar</h2>
-        <table>
-          <thead><tr><th scope="col">Fonte</th><th scope="col">Relevância</th></tr></thead>
-          <tbody>
-            <tr><td><strong>CF, art. 195, I, “b”</strong></td><td>Materialidade receita/faturamento das contribuições sociais.</td></tr>
-            <tr><td><strong>Tema 118/STF (RE 592.616)</strong></td><td>Mérito julgado em 21/10/2026; tese acima. O pedido de compensação não foi conhecido (matéria infraconstitucional).</td></tr>
-            <tr><td><strong>Leis 9.718/1998 e 10.833/2003</strong></td><td>Bases de cálculo do PIS e da Cofins sobre as quais a exclusão atua.</td></tr>
-          </tbody>
-        </table>
-        <h2>3. O ponto aberto: modulação dos efeitos</h2>
+        <p>O STF concluiu em <strong>21/10/2026</strong> o julgamento do <strong>RE 592.616 (Tema 118 da repercussão geral)</strong>: por maioria, decidiu que o <strong>ISS não integra a base de cálculo do PIS e da Cofins</strong>, porque o valor arrecadado a esse título pertence ao município/DF e apenas transita pelo patrimônio do prestador, sem caráter de definitividade — mesma lógica do Tema 69 (ICMS).</p>
+        <blockquote cite="https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=118">
+          <p>“O valor correspondente ao ISS não integra a base de cálculo das contribuições sociais referentes ao PIS e à COFINS, pelo fato de o ISS qualificar-se como simples ingresso financeiro que meramente transita, sem qualquer caráter de definitividade, pelo patrimônio e pela contabilidade do contribuinte, sob pena de transgressão ao art. 195, I, ‘b’, da Constituição.”</p>
+        </blockquote>
+        <p>A seguir, apresenta-se a análise jurídica, contábil e operacional de cada tópico do roteiro, acompanhada dos respectivos fundamentos legais e jurisprudenciais.</p>
+
+        <h2>2. Análise das Teses Jurídicas</h2>
+        <h3>Tese 1: Natureza jurídica do ingresso e a simetria com o Tema 69/STF</h3>
+        <p><em>“ISS é receita do Município, não do contribuinte — mesma lógica do Tema 69/STF”</em></p>
+        <p><strong>Fundamento Constitucional:</strong> A Constituição Federal, em seu <strong>art. 195, inciso I, alínea “b”</strong> (com redação dada pela Emenda Constitucional nº 20/1998), autoriza a União a instituir contribuições sociais sobre a <strong>receita</strong> ou o <strong>faturamento</strong> do empregador, da empresa e da entidade a ela equiparada.</p>
+        <p><strong>Conceito de Receita e Faturamento:</strong> Sob a ótica contábil e constitucional, receita corresponde ao ingresso financeiro que se incorpora definitivamente ao patrimônio da pessoa jurídica, representando riqueza nova. O valor relativo ao ISS, embora transite pela contabilidade e pela conta bancária da empresa prestadora, constitui mero ingresso de caixa com destinação vinculada aos cofres do Município ou do Distrito Federal (<strong>art. 156, inciso III, da CF/88</strong>).</p>
+        <p><strong>Conexão com o Tema 69/STF (RE 574.706):</strong> No julgamento do Tema 69 (“Tese do Século”), o STF definiu que o ICMS não compõe a base de cálculo do PIS e da COFINS por não constituir faturamento ou receita do contribuinte, mas sim ônus fiscal repassado ao ente federativo. Aplicando exatamente essa mesma razão de decidir (<em>ratio decidendi</em>), o STF fixou no <strong>Tema 118 (RE 592.616)</strong> que o ISS também não integra a base dessas contribuições.</p>
+        <p><strong>Conflito Infraconstitucional Superado:</strong> A Receita Federal exigia a inclusão com base no <strong>art. 12, § 5º, do Decreto-Lei nº 1.598/1977</strong> (incluído pela <strong>Lei nº 12.973/2014</strong>), que determinava que a receita bruta compreendia os tributos sobre ela incidentes. Contudo, como a definição constitucional de receita prevalece sobre a lei ordinária (<strong>art. 110 do Código Tributário Nacional — CTN</strong>), a regra legal foi afastada para fins de incidência do PIS e da COFINS.</p>
+        <h3>Tese 2: Direito à compensação dos últimos 5 anos e exclusão futura</h3>
+        <p><em>“Direito à compensação dos últimos 5 anos e exclusão futura”</em></p>
+        <p><strong>Repetição do Indébito e Prazo Prescricional (5 anos):</strong> O contribuinte que recolheu tributo indevido ou a maior tem direito à restituição ou compensação (<strong>art. 165, inciso I, do CTN</strong>). O prazo para pleitear esse direito extingue-se em <strong>5 anos contados da data da extinção do crédito tributário</strong> — ou seja, do pagamento antecipado nos tributos sujeitos a lançamento por homologação (<strong>art. 168, inciso I, do CTN</strong>, interpretado pelo <strong>art. 3º da Lei Complementar nº 118/2005</strong>).</p>
+        <p><strong>Regra da Compensação Tributária:</strong> A compensação de créditos decorrentes de decisão judicial exige o <strong>trânsito em julgado da sentença ou acórdão favorável antes do aproveitamento administrativo</strong> (<strong>art. 170-A do CTN</strong>), operacionalizando-se via declaração eletrônica (PER/DCOMP) nos termos do <strong>art. 74 da Lei nº 9.430/1996</strong>.</p>
+        <p><strong>Ponto de Atenção — Modulação de Efeitos e Reforma Tributária:</strong></p>
         <ul>
-          <li>O Plenário <strong>não modulou</strong> neste momento: a definição do alcance temporal foi remetida aos <strong>embargos de declaração</strong>.</li>
-          <li>Em 22/10/2026, a União protocolou pedido de <strong>suspensão nacional</strong> dos processos sobre o tema até o trânsito em julgado ou o julgamento dos embargos.</li>
-          <li>Proposta ventilada no julgamento (Min. Luiz Fux, com adesão do Min. André Mendonça): efeitos a partir da publicação da ata (23/10/2026 no DJE), ressalvadas ações e processos administrativos pendentes e valores ainda não recolhidos — <strong>não decidida</strong>.</li>
-          <li>Como a <strong>CBS substitui PIS/COFINS a partir de 01/01/2027</strong>, o valor econômico está sobretudo nos períodos passados (prescrição quinquenal) e na janela até a transição.</li>
+          <li><strong>Modulação de Efeitos:</strong> No julgamento do mérito do Tema 118, o STF não modulou os efeitos da decisão, deixando a questão em aberto para eventual análise em Embargos de Declaração. Caso a Corte module os efeitos posteriormente (como ocorreu no Tema 69), o direito aos 5 anos anteriores pode ficar restrito apenas aos contribuintes que já possuíam ação judicial ou requerimento administrativo protocolado até a data de corte definida pelo Tribunal.</li>
+          <li><strong>Horizonte Temporal (Exclusão Futura):</strong> A exclusão futura aplica-se enquanto vigentes o PIS e a COFINS. Conforme o <strong>art. 126, inciso I, alínea “a”, do Ato das Disposições Constitucionais Transitórias (ADCT)</strong> (incluído pela <strong>EC nº 132/2023</strong>) e a <strong>Lei Complementar nº 214/2025</strong>, o PIS e a COFINS serão extintos a partir de <strong>1º de janeiro de 2027</strong>, sendo substituídos pela Contribuição sobre Bens e Serviços (CBS) — cuja base de cálculo já exclui legalmente o ISS por força do <strong>art. 12, § 2º, inciso V, da LC nº 214/2025</strong>.</li>
         </ul>
-        <h2>4. Roteiro de estudo e recuperação</h2>
+
+        <h2>3. Análise da Oportunidade Tributária</h2>
+        <p><em>“Excluir o ISS do conceito de receita/faturamento para PIS/COFINS.”</em></p>
+        <p>A oportunidade consiste na redução da carga tributária incidente sobre a receita bruta auferida na prestação de serviços, refletindo diretamente nas leis de regência das contribuições:</p>
+        <div class="table-wrap" role="region" aria-label="Tabela: impacto da exclusão do ISS por regime de apuração" tabindex="0">
+          <table>
+            <caption>Impacto da exclusão do ISS da base de cálculo do PIS/COFINS por regime de apuração</caption>
+            <thead>
+              <tr><th scope="col">Regime de Apuração</th><th scope="col">Legislação de Regência</th><th scope="col">Alíquotas Padrão (PIS + COFINS)</th><th scope="col">Impacto da Exclusão do ISS</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Cumulativo (Lucro Presumido)</td><td>Lei nº 9.718/1998 (arts. 2º e 3º)</td><td>3,65% (0,65% PIS + 3,00% COFINS)</td><td>Redução direta da base de cálculo sobre o faturamento de serviços.</td></tr>
+              <tr><td>Não Cumulativo (Lucro Real)</td><td>Lei nº 10.637/2002 (art. 1º) e Lei nº 10.833/2003 (art. 1º)</td><td>9,25% (1,65% PIS + 7,60% COFINS)</td><td>Redução direta da base de cálculo sobre a receita bruta de serviços.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><em>Nota de delimitação:</em> Empresas optantes pelo <strong>Simples Nacional</strong> (<strong>Lei Complementar nº 123/2006</strong>) não se beneficiam dessa tese na apuração unificada, pois o recolhimento ocorre mediante alíquota única sobre a receita bruta definida em lei complementar própria, sem destaque isolado para dedução de bases federais.</p>
+
+        <h2>4. Análise Técnica do Plano de Ação</h2>
+        <h3>Etapa 1: Identificar empresas prestadoras de serviço</h3>
+        <p><strong>Enquadramento:</strong> Devem ser selecionadas as pessoas jurídicas contribuintes do ISS — cujos serviços constam na Lista Anexa à <strong>Lei Complementar nº 116/2003 (art. 1º)</strong> — e que estejam submetidas aos regimes do <strong>Lucro Real</strong> ou <strong>Lucro Presumido</strong> (não optantes pelo Simples Nacional).</p>
+        <p><strong>Atenção ao ISS Fixo:</strong> Sociedades uniprofissionais que recolhem o ISS em valor fixo por profissional habilitado (<strong>art. 9º, §§ 1º e 3º, do Decreto-Lei nº 406/1968</strong>, recepcionado pela CF/88) não possuem ISS embutido proporcionalmente no preço de cada nota fiscal, o que inviabiliza ou restringe o aproveitamento da tese.</p>
+        <h3>Etapa 2: Levantar notas fiscais com ISS destacado</h3>
+        <p><strong>Documentação Fiscal e Escrituração:</strong> O levantamento abrange as Notas Fiscais de Serviços Eletrônicas (NFS-e) emitidas nos últimos 60 meses, confrontadas com os registros da <strong>EFD-Contribuições</strong> (Escrituração Fiscal Digital das Contribuições, instituída pela <strong>Instrução Normativa RFB nº 1.252/2012</strong>).</p>
+        <p><strong>Critério Técnico (ISS Destacado vs. Recolhido):</strong> Seguindo a diretriz consolidada pela jurisprudência do STF no Tema 69 (embargos de declaração), o valor a ser excluído da base de cálculo é o <strong>ISS destacado na nota fiscal</strong> (alíquota entre 2% e 5%, conforme o <strong>art. 8º e art. 8º-A da LC nº 116/2003</strong>), e não necessariamente o valor efetivamente pago ao Município ao final do mês (que pode sofrer compensações ou parcelamentos municipais).</p>
+        <p><strong>Retenção na Fonte:</strong> Nos casos em que o tomador retém o ISS na fonte (<strong>art. 6º da LC nº 116/2003</strong>), o imposto continua integrando o preço bruto do serviço e sendo repassado ao Município, devendo igualmente ser excluído da base de cálculo do PIS/COFINS do prestador.</p>
+        <h3>Etapa 3: Recalcular bases de PIS/COFINS</h3>
+        <p><strong>Mecânica de Cálculo:</strong> Para cada período de apuração mensal dos últimos 5 anos:</p>
         <ol>
-          <li>Quantifique o ISS destacado incluído nas bases de PIS/COFINS por período (últimos 5 anos).</li>
-          <li>Verifique se já há ação ou processo administrativo versando a exclusão — a ressalva da modulação tende a protegê-los, mas depende dos embargos.</li>
-          <li>Não antecipe a compensação de períodos já discutidos sem avaliar a suspensão nacional requerida e o risco de glosa.</li>
-          <li>Acompanhe o julgamento dos embargos (modulação) e, a partir de 2027, a base da CBS (LC 214/2025), que não admite a mesma discussão.</li>
+          <li>Apura-se a base de cálculo original declarada na EFD-Contribuições e na DCTF (<strong>Instrução Normativa RFB nº 2.005/2021</strong>).</li>
+          <li>Deduz-se o somatório do ISS destacado nas NFS-e daquele mês.</li>
+          <li>Aplica-se a alíquota correspondente (3,65% ou 9,25%) sobre a nova base reduzida para encontrar o valor devido.</li>
+          <li>Subtrai-se o valor devido do valor efetivamente pago via DARF para apurar o indébito principal.</li>
         </ol>
+        <p><strong>Atualização Monetária:</strong> O crédito apurado mês a mês é corrigido exclusivamente pela <strong>taxa SELIC</strong>, acumulada a partir do mês subsequente ao do pagamento indevido até o mês anterior ao da compensação, acrescida de 1% no mês da efetivação, conforme o <strong>art. 39, § 4º, da Lei nº 9.250/1995</strong> e o <strong>art. 73 da Lei nº 9.532/1997</strong>.</p>
+        <h3>Etapa 4: Avaliar mandado de segurança para compensação e exclusão futura</h3>
+        <p><strong>Via Processual:</strong> O Mandado de Segurança é o instrumento constitucional previsto no <strong>art. 5º, inciso LXIX, da CF/88</strong> e disciplinado pela <strong>Lei nº 12.016/2009</strong>, utilizado para proteger direito líquido e certo comprovado de plano por prova documental pré-constituída (notas fiscais, guias de recolhimento e declarações fiscais).</p>
+        <p><strong>Cabimento para Declaração de Compensação:</strong> A adequação da via mandamental é pacificada pela <strong>Súmula 213 do Superior Tribunal de Justiça (STJ)</strong>:</p>
+        <blockquote>
+          <p>“O mandado de segurança constitui ação adequada para a declaração do direito à compensação tributária”.</p>
+        </blockquote>
+        <p><strong>Vantagem Processual e Riscos:</strong></p>
+        <ul>
+          <li><strong>Ausência de Honorários Sucumbenciais:</strong> No Mandado de Segurança não há condenação ao pagamento de honorários advocatícios à parte contrária (<strong>art. 25 da Lei nº 12.016/2009</strong> e <strong>Súmula 512/STF</strong>), reduzindo o risco financeiro da demanda.</li>
+          <li><strong>Limitação Temporal da Prova Pré-Constituída:</strong> Conforme jurisprudência do STJ (<strong>Súmula 461</strong> e precedentes repetitivos), o Mandado de Segurança permite declarar o direito à compensação dos valores recolhidos nos <strong>5 anos anteriores à impetração</strong>, desde que acompanhado de prova documental mínima da condição de contribuinte e dos recolhimentos, deixando a liquidação exata dos valores para a esfera administrativa (via PER/DCOMP) após o trânsito em julgado (<strong>art. 170-A do CTN</strong>).</li>
+          <li><strong>Urgência Estratégica:</strong> Protocolar o Mandado de Segurança antes de eventual decisão em Embargos de Declaração no STF sobre a modulação de efeitos resguarda o direito da empresa de recuperar os últimos 5 anos caso a Corte limite os efeitos retroativos apenas às ações já ajuizadas.</li>
+        </ul>
 
         <h2>Fontes oficiais para aprofundar</h2>
         <ul>
           <li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Código Tributário Nacional (Lei nº 5.172/1966) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm" target="_blank" rel="noopener">Decreto-Lei nº 1.598/1977 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9718.htm" target="_blank" rel="noopener">Lei 9.718/1998 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm" target="_blank" rel="noopener">Lei nº 10.637/2002 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l10833.htm" target="_blank" rel="noopener">Lei 10.833/2003 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm" target="_blank" rel="noopener">Lei Complementar nº 116/2003 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm" target="_blank" rel="noopener">Lei nº 12.016/2009 (Mandado de Segurança) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener">Lei Complementar nº 214/2025 — texto oficial (Planalto)</a></li>
           <li><a href="https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=118" target="_blank" rel="noopener">STF — página do Tema 118 (RE 592.616)</a></li>
           <li><a href="https://noticias.stf.jus.br/postsnoticias/stf-decide-que-iss-nao-integra-base-de-calculo-do-pis-e-da-cofins/" target="_blank" rel="noopener">STF — notícia do julgamento do Tema 118 (21/10/2026)</a></li>
         </ul>
