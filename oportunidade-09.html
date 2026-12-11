@@ -34,6 +34,8 @@
     .article td { padding: 0.75rem 1rem; color: var(--text-muted); border-bottom: 1px solid rgba(255, 255, 255, 0.05); vertical-align: top; }
     .article tr:last-child td { border-bottom: none; }
     .article td strong { color: var(--white); }
+    .article .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; border-radius: var(--radius); }
+    .article .table-wrap table { margin: 0; min-width: 560px; }
     .highlight-box { background: var(--bg-card); border: 1px solid rgba(212, 168, 75, 0.22); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.15rem 1.35rem; margin: 1.5rem 0; }
     .highlight-box p { margin-bottom: 0.5rem; }
     .highlight-box p:last-child { margin-bottom: 0; }
@@ -76,38 +78,89 @@
       </header>
       <article class="article">
         <h2>1. O problema em uma frase</h2>
-Na substituição tributária progressiva, o substituto recolhe o ICMS de toda a cadeia; o substituído (varejista) revende com esse valor embutido no preço. O STJ decidiu que esse ICMS-ST <strong>não compõe a base de cálculo do PIS e da COFINS do substituído</strong> — não é receita do varejista, é imposto de terceiro apenas transitado pelo preço.
-        <h2>2. Dispositivos e precedentes para verificar</h2>
-        <table>
-          <thead><tr><th scope="col">Fonte</th><th scope="col">O que diz</th></tr></thead>
-          <tbody>
-            <tr><td><strong>CF, art. 195, I, “b”</strong></td><td>PIS/COFINS incidem sobre receita/faturamento — conceito que o STF delimita desde o Tema 69.</td></tr>
-            <tr><td><strong>Tema 69/STF (RE 574.706)</strong></td><td>O ICMS não integra a base do PIS/COFINS por não se incorporar definitivamente ao patrimônio do contribuinte.</td></tr>
-            <tr><td><strong>Tema 1.125/STJ</strong></td><td>“O ICMS-ST não compõe a base de cálculo da Contribuição ao PIS e da COFINS devidas pelo contribuinte substituído no regime de substituição tributária progressiva.”</td></tr>
-            <tr><td><strong>Leis 9.718/1998 e 10.833/2003</strong></td><td>Definem as bases de cálculo sobre receita bruta/faturamento sobre as quais a tese atua.</td></tr>
-          </tbody>
-        </table>
-        <h2>3. Situação atual e cuidados</h2>
-        <p>O Tema 1.125 consolidou na Primeira Seção do STJ entendimento que as turmas já aplicavam e que a própria Receita Federal reconhece em orientação ao contribuinte. Três cuidados práticos:</p>
+        <p>Na substituição tributária progressiva, o substituto recolhe o ICMS de toda a cadeia; o substituído (varejista) revende com esse valor embutido no preço. O STJ decidiu que esse ICMS-ST <strong>não compõe a base de cálculo do PIS e da COFINS do substituído</strong> — não é receita do varejista, é imposto de terceiro apenas transitado pelo preço.</p>
+        <p>A estrutura de estudo detalha a tese tributária que permite aos contribuintes substituídos excluírem o ICMS-ST (Imposto sobre Circulação de Mercadorias e Serviços — Substituição Tributária) da base de cálculo das contribuições ao PIS (Programa de Integração Social) e à COFINS (Contribuição para o Financiamento da Seguridade Social).</p>
+
+        <h2>2. Fundamento Constitucional e Legal da Base de Cálculo</h2>
+        <p>Para compreender por que o tributo estadual não deve compor a base das contribuições federais, parte-se da definição constitucional e legal do que constitui a base tributável (receita bruta ou faturamento):</p>
         <ul>
-          <li><strong>Quem é substituído</strong> (revende mercadoria sujeita a ST): é ele quem exclui o ICMS-ST da sua base — o substituto não tem o que excluir no recolhimento retido.</li>
-          <li><strong>Quanto excluir</strong>: o valor do ICMS-ST destacado/retido nas aquisições e embutido nas revendas, escriturado por período — não uma estimativa genérica.</li>
-          <li><strong>Alcance temporal</strong>: confira a modulação e os marcos de cada precedente envolvido e a prescrição quinquenal para repetição/compensação dos últimos 5 anos.</li>
+          <li><strong>Constituição Federal de 1988 (art. 195, inciso I, alínea “b”):</strong> Estabelece que a seguridade social será financiada mediante contribuições sociais do empregador, da empresa e da entidade a ela equiparada incidentes sobre <strong>a receita ou o faturamento</strong>.</li>
+          <li><strong>Leis nº 10.637/2002 (art. 1º) e nº 10.833/2003 (art. 1º):</strong> Regem, respectivamente, o PIS e a COFINS no regime não cumulativo, definindo que o fato gerador é o auferimento de receitas pelo contribuinte.</li>
+          <li><strong>Lei Complementar nº 70/1991 (art. 2º) e Lei nº 9.718/1998 (art. 2º e art. 3º):</strong> Regem o regime cumulativo, estabelecendo o faturamento (receita bruta) como base de cálculo das contribuições.</li>
         </ul>
-        <h2>4. Roteiro de estudo e recuperação</h2>
-        <ol>
-          <li>Identifique mercadorias sujeitas a ST nas suas entradas e separe o <strong>ICMS-ST retido</strong> por período.</li>
-          <li>Reconstitua a base de PIS/COFINS declarada e quantifique o valor indevidamente tributado.</li>
-          <li>Escolha o caminho (retificação/compensação administrativa ou judicial) com base no Tema 1.125 e no Tema 69.</li>
-          <li>Ajuste a escrituração (EFD-Contribuições) para os períodos futuros e preserve os documentos de aquisição.</li>
-        </ol>
+
+        <h2>3. Análise das Teses Jurídicas</h2>
+        <h3>A. Tema 69 do STF (A “Tese do Século”)</h3>
+        <p><strong>O que diz o texto:</strong> <em>“ICMS não integra o conceito de receita/faturamento.”</em></p>
+        <p><strong>Análise didática:</strong> No julgamento do Recurso Extraordinário (RE) 574.706, o Supremo Tribunal Federal (STF) fixou o entendimento de que o valor arrecadado a título de ICMS próprio não se incorpora ao patrimônio do contribuinte. Ele apenas transita pelo caixa da empresa para ser repassado aos cofres públicos estaduais. Como não representa riqueza nova nem acréscimo patrimonial, não se enquadra no conceito constitucional de receita ou faturamento previsto no <strong>art. 195, I, “b”, da Constituição Federal</strong>.</p>
+        <h3>B. Tema 1.125 do STJ (Aplicação específica ao ICMS-ST)</h3>
+        <p><strong>O que diz o texto:</strong> <em>“ICMS-ST não compõe a base de cálculo do PIS/COFINS do substituído.”</em></p>
+        <p><strong>Análise didática:</strong> No regime de Substituição Tributária para frente (previsto no <strong>art. 150, § 7º, da Constituição Federal</strong> e regulamentado pela <strong>Lei Complementar nº 87/1996 — Lei Kandir, art. 6º</strong>), o fabricante ou importador (substituto) recolhe antecipadamente o ICMS que seria devido nas etapas seguintes até o consumidor final. O varejista ou atacadista (substituído) recebe a mercadoria com o imposto já pago. No julgamento dos Recursos Especiais (REsps) 1.896.678/RS e 1.958.265/RS, o Superior Tribunal de Justiça (STJ) aplicou a mesma lógica do STF (Tema 69) ao ICMS-ST, garantindo isonomia entre contribuintes sujeitos à tributação comum e aqueles sujeitos à substituição tributária, conforme o princípio da igualdade tributária (<strong>art. 150, II, da Constituição Federal</strong>).</p>
+        <h3>C. Natureza Contábil e Jurídica do ICMS-ST</h3>
+        <p><strong>O que diz o texto:</strong> <em>“ICMS-ST é custo de aquisição e receita dos Estados, não do contribuinte.”</em></p>
+        <p><strong>Análise didática:</strong> Quando o contribuinte substituído vende a mercadoria, o valor do ICMS-ST embutido no preço já pertence ao Estado (foi recolhido anteriormente pelo substituto). Para o substituído, o imposto destacado na nota fiscal de entrada compõe o <strong>custo de aquisição da mercadoria</strong>, mas não constitui receita própria na revenda. Nos termos do <strong>art. 12 do Decreto-Lei nº 1.598/1977</strong> (com redação dada pela Lei nº 12.973/2014), a receita bruta compreende o produto da venda de bens e serviços, excluídos os tributos não cumulativos cobrados destacadamente do comprador ou contratante, dos quais o vendedor seja mero depositário.</p>
+        <p>O Tema 1.125 consolidou na Primeira Seção do STJ entendimento que as turmas já aplicavam e que a própria Receita Federal reconhece em orientação ao contribuinte.</p>
+
+        <h2>4. Oportunidade Tributária</h2>
+        <p><strong>O que diz o texto:</strong> <em>“Excluir ICMS-ST da base de cálculo do PIS/COFINS para contribuintes substituídos.”</em></p>
+        <p><strong>Análise didática:</strong> A oportunidade destina-se exclusivamente aos <strong>contribuintes substituídos</strong> (empresas que adquirem mercadorias com o ICMS-ST já retido na etapa anterior, como atacadistas, distribuidores e varejistas) que apuram PIS e COFINS nos regimes <strong>cumulativo (Lucro Presumido)</strong> ou <strong>não cumulativo (Lucro Real)</strong> — empresas do Simples Nacional possuem sistemática própria regida pela <strong>Lei Complementar nº 123/2006</strong>. Ao excluir a parcela do ICMS-ST do valor total da venda, reduz-se a base de cálculo, gerando economia tributária imediata e direito à restituição do passado.</p>
+        <p><strong>Cuidados práticos:</strong></p>
+        <ul>
+          <li><strong>Quem exclui é o substituído</strong> (revende mercadoria sujeita a ST) — o substituto não tem o que excluir no recolhimento retido.</li>
+          <li><strong>Quanto excluir:</strong> o valor do ICMS-ST destacado/retido nas aquisições e embutido nas revendas, escriturado por período — não uma estimativa genérica.</li>
+          <li><strong>Alcance temporal:</strong> confira a modulação e os marcos de cada precedente envolvido e a prescrição quinquenal para repetição/compensação dos últimos 5 anos.</li>
+        </ul>
+
+        <h2>5. Análise do Plano de Ação</h2>
+        <p>O roteiro operacional dividido em três etapas segue os ritos administrativos, contábeis e processuais exigidos pela legislação:</p>
+        <div class="table-wrap" role="region" aria-label="Tabela: plano de ação em três etapas" tabindex="0">
+          <table>
+            <caption>Plano de ação em três etapas para exclusão do ICMS-ST da base do PIS/COFINS</caption>
+            <thead>
+              <tr><th scope="col">Etapa</th><th scope="col">Ação Prática</th><th scope="col">Base Legal e Procedimental</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1. Levantamento Fiscal</td>
+                <td>Identificar mercadorias sujeitas à substituição tributária</td>
+                <td>Análise das notas fiscais eletrônicas (NF-e) de entrada e saída, verificando os Códigos de Situação Tributária (CST 10, 30, 60, 70) e CFOPs específicos previstos nos convênios e protocolos do CONFAZ (Lei Complementar nº 87/1996, art. 9º).</td>
+              </tr>
+              <tr>
+                <td>2. Apuração e Cálculo</td>
+                <td>Levantar bases de PIS/COFINS dos últimos 5 anos e calcular valores pagos a maior</td>
+                <td>O prazo de 5 anos decorre da prescrição quinquenal para pleitear a restituição ou compensação de tributos pagos indevidamente, conforme o art. 168, inciso I, combinado com o art. 165, inciso I, do Código Tributário Nacional (CTN — Lei nº 5.172/1966). Os valores são extraídos da EFD-Contribuições e da EFD ICMS/IPI.</td>
+              </tr>
+              <tr>
+                <td>3. Medida Judicial</td>
+                <td>Ajuizar mandado de segurança para recuperação e adequação futura</td>
+                <td>O Mandado de Segurança é regido pela Lei nº 12.016/2009 (art. 1º) e pelo art. 5º, inciso LXIX, da Constituição Federal. Permite o reconhecimento do direito líquido e certo para cessar a cobrança futura e autorizar a compensação administrativa dos créditos passados via PER/DCOMP após o trânsito em julgado (art. 170-A do CTN e art. 74 da Lei nº 9.430/1996).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Resumo dos Dispositivos Legais Citados</h2>
+        <ul>
+          <li><strong>Constituição Federal (CF/88):</strong> art. 5º, LXIX; art. 150, II e § 7º; art. 195, I, “b”.</li>
+          <li><strong>Código Tributário Nacional (Lei nº 5.172/1966):</strong> art. 165, I; art. 168, I; art. 170-A.</li>
+          <li><strong>Lei Kandir (LC nº 87/1996):</strong> art. 6º e art. 9º.</li>
+          <li><strong>Legislação de PIS/COFINS:</strong> LC nº 70/1991 (art. 2º); Lei nº 9.718/1998 (arts. 2º e 3º); Lei nº 10.637/2002 (art. 1º); Lei nº 10.833/2003 (art. 1º).</li>
+          <li><strong>Receita Bruta e Compensação:</strong> Decreto-Lei nº 1.598/1977 (art. 12); Lei nº 9.430/1996 (art. 74).</li>
+          <li><strong>Lei do Mandado de Segurança:</strong> Lei nº 12.016/2009 (art. 1º).</li>
+        </ul>
 
         <h2>Fontes oficiais para aprofundar</h2>
         <ul>
           <li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Código Tributário Nacional (Lei nº 5.172/1966) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm" target="_blank" rel="noopener">Decreto-Lei nº 1.598/1977 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp70.htm" target="_blank" rel="noopener">Lei Complementar nº 70/1991 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9718.htm" target="_blank" rel="noopener">Lei 9.718/1998 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm" target="_blank" rel="noopener">Lei nº 10.637/2002 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l10833.htm" target="_blank" rel="noopener">Lei 10.833/2003 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm" target="_blank" rel="noopener">LC 87/1996 (Lei Kandir) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9430.htm" target="_blank" rel="noopener">Lei nº 9.430/1996 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm" target="_blank" rel="noopener">Lei nº 12.016/2009 (Mandado de Segurança) — texto oficial (Planalto)</a></li>
         </ul>
         <p class="footer-detail">Este material tem caráter informativo e não substitui aconselhamento jurídico individualizado. Confira sempre o texto vigente dos dispositivos citados e a jurisprudência atualizada antes de aplicar qualquer tese.</p>
       </article>
