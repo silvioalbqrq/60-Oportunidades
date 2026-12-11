@@ -34,6 +34,10 @@
     .article td { padding: 0.75rem 1rem; color: var(--text-muted); border-bottom: 1px solid rgba(255, 255, 255, 0.05); vertical-align: top; }
     .article tr:last-child td { border-bottom: none; }
     .article td strong { color: var(--white); }
+    .article blockquote { margin: 1.25rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--gold); background: var(--bg-card); border-radius: 0 var(--radius) var(--radius) 0; }
+    .article blockquote p { margin: 0; font-style: italic; }
+    .article .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; border-radius: var(--radius); }
+    .article .table-wrap table { margin: 0; min-width: 560px; }
     .highlight-box { background: var(--bg-card); border: 1px solid rgba(212, 168, 75, 0.22); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.15rem 1.35rem; margin: 1.5rem 0; }
     .highlight-box p { margin-bottom: 0.5rem; }
     .highlight-box p:last-child { margin-bottom: 0; }
@@ -75,34 +79,117 @@
       </header>
       <article class="article">
         <h2>1. A controvérsia</h2>
-Remessas ao exterior para pagamento de <strong>serviços prestados sem transferência de tecnologia</strong> geram a pergunta clássica: incidem as alíquotas de IRRF de <strong>royalties/serviços técnicos (em regra 15%, 25% para paraísos fiscais)</strong> — como fazia a Receita com base no Ato Declaratório Normativo Cosit 1/2000 — ou o rendimento é <strong>lucro da empresa prestadora</strong>, tributável só na residência quando há tratado (modelo OCDE, art. 7º), sem retenção brasileira? O STJ afetou a questão como <strong>Tema 1.287</strong> (relatoria do Min. Teodoro Silva Santos, REsp 2.133.454); no julgamento em curso, o relator votou pela <strong>incidência</strong> — sem tese final publicada até o fechamento desta página.
-        <h2>2. Dispositivos para verificar</h2>
-        <table>
-          <thead><tr><th scope="col">Fonte</th><th scope="col">Relevância</th></tr></thead>
-          <tbody>
-            <tr><td><strong>ADN Cosit 1/2000</strong></td><td>Equiparação histórica dos serviços técnicos a royalties para fins de IRRF — entendimento hoje contestado à luz dos tratados.</td></tr>
-            <tr><td><strong>Tratados de bitributação</strong></td><td>Distinção entre lucros das empresas (art. 7º do modelo) e royalties (art. 12) na qualificação do pagamento.</td></tr>
-            <tr><td><strong>Regras de IRRF sobre remessas</strong></td><td>Alíquotas e hipóteses de retenção sobre rendimentos pagos a beneficiários no exterior (serviços, assistência técnica, royalties) — nomear o dispositivo exato por tipo de remessa na apuração.</td></tr>
-            <tr><td><strong>CIDE-Remessas (Lei 10.168/2000)</strong></td><td>Contribuição distinta do IRRF (10% sobre remessas técnicas/royalties) — não confundir os dois tributos.</td></tr>
-          </tbody>
-        </table>
-        <h2>3. Situação atual</h2>
+        <p>Remessas ao exterior para pagamento de <strong>serviços prestados sem transferência de tecnologia</strong> geram a pergunta clássica: incidem as alíquotas de IRRF de <strong>royalties/serviços técnicos (em regra 15%, 25% para paraísos fiscais)</strong> — como fazia a Receita com base no Ato Declaratório Normativo Cosit 1/2000 — ou o rendimento é <strong>lucro da empresa prestadora</strong>, tributável só na residência quando há tratado (modelo OCDE, art. 7º), sem retenção brasileira? O STJ afetou a questão como <strong>Tema 1.287</strong> (relatoria do Min. Teodoro Silva Santos, REsp 2.133.454); no julgamento em curso, o relator votou pela <strong>incidência</strong> — sem tese final publicada até o fechamento desta página.</p>
+        <p>A estrutura apresentada sintetiza uma tese tributária e seu plano de execução operacional voltado à recuperação ou afastamento da retenção do <strong>Imposto de Renda Retido na Fonte (IRRF)</strong> sobre pagamentos feitos a prestadores de serviços no exterior.</p>
+        <p>A seguir, a dissecação técnica, didática e rigorosamente fundamentada nos dispositivos legais e normativos aplicáveis a cada bloco do texto.</p>
+
+        <h2>2. Contextualização: O Conflito Normativo Base</h2>
+        <p>Para compreender as teses do texto, é necessário observar o conflito entre a legislação interna brasileira e os tratados internacionais:</p>
+        <p><strong>A regra interna (Incide IRRF):</strong> Pela legislação doméstica, os rendimentos provenientes de serviços prestados por residentes ou domiciliados no exterior sujeitam-se à incidência do IRRF na fonte pagadora brasileira (alíquota geral de <strong>15%</strong> ou <strong>25%</strong>, conforme o caso), nos termos do <strong>art. 7º da Lei nº 9.779/1999</strong> e dos <strong>arts. 741, inciso I, e 765 do Decreto nº 9.580/2018 (Regulamento do Imposto de Renda — RIR/2018)</strong>.</p>
+        <p><strong>A prevalência dos tratados:</strong> O <strong>art. 98 do Código Tributário Nacional (Lei nº 5.172/1966 — CTN)</strong> estabelece que os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna e serão observados pela que lhes sobrevenha. Assim, havendo acordo para evitar a dupla tributação entre o Brasil e o país do prestador estrangeiro, a regra do tratado prevalece sobre a Lei nº 9.779/1999.</p>
+
+        <h2>3. Análise das Teses</h2>
+        <h3>Tese 1: Ilegalidade da incidência de IRRF sobre remessas ao exterior por serviços sem transferência de tecnologia, em países com tratado contra bitributação</h3>
+        <p>A fundamentação dessa tese apoia-se na interpretação sistemática dos Acordos para Evitar a Dupla Tributação (ADTs) celebrados pelo Brasil (baseados na Convenção Modelo da OCDE) e nas normas infralegais da própria Receita Federal:</p>
+        <p><strong>Enquadramento como “Lucros das Empresas” (Artigo 7º dos Tratados):</strong> Nos tratados contra bitributação, o <strong>Artigo 7º (ou Artigo VII)</strong> dispõe que:</p>
+        <blockquote>
+          <p>“os lucros de uma empresa de um Estado Contratante só podem ser tributados nesse Estado, a não ser que a empresa exerça sua atividade no outro Estado Contratante por meio de um estabelecimento permanente aí situado”</p>
+        </blockquote>
+        <p>A tese sustenta que o preço pago pelo serviço integra a receita operacional (lucro empresarial) da empresa estrangeira, devendo ser tributado exclusivamente no país de residência do prestador, vedando a retenção na fonte pelo Brasil (desde que a empresa estrangeira não possua estabelecimento permanente no território brasileiro).</p>
+        <p><strong>Afastamento da regra residual de “Outros Rendimentos” (Artigo 21 ou 22 dos Tratados):</strong> Historicamente, a Receita Federal (por meio do já revogado <strong>Ato Declaratório Normativo COSIT nº 1/2000</strong>) tentou enquadrar tais remessas no artigo referente a “Rendimentos não expressamente mencionados” (geralmente o <strong>Artigo 21 ou 22 dos tratados</strong>), o que permitiria a tributação no país da fonte (Brasil). O Judiciário (a partir do <em>leading case</em> “Copesul”, no REsp 1.161.467/RS) afastou essa interpretação, entendendo que o conceito de lucro empresarial do <strong>Artigo 7º</strong> abrange a remuneração por serviços.</p>
+        <p><strong>A exceção dos Protocolos aos Tratados (Equiparação a <em>royalties</em> — Artigo 12) e a posição atual da RFB:</strong> Após perder no Judiciário, a Receita Federal editou o <strong>Ato Declaratório Interpretativo (ADI) RFB nº 5/2014</strong>, reconhecendo parcialmente a aplicação do <strong>Artigo 7º (lucros das empresas)</strong>, <strong>exceto quando</strong>:</p>
         <ul>
-          <li><strong>Tema 1.287 em julgamento</strong>: afetado ao rito dos repetitivos; voto do relator pela incidência quando há tratado — aguarde a tese para uniformizar condutas.</li>
-          <li><strong>Turmas divergiram historicamente</strong>: decisões ora afastam a equiparação a royalties (sem transferência de tecnologia + tratado com cláusula de lucros), ora a mantêm.</li>
-          <li><strong>RFB</strong>: entendimentos recentes passaram a reconhecer a relevância dos tratados na qualificação — confira soluções de consulta vigentes para o seu contrato-tipo antes de reter ou deixar de reter.</li>
+          <li>o protocolo do respectivo tratado equiparar expressamente serviços técnicos e assistência técnica a <strong>royalties (Artigo 12 do tratado)</strong>, hipótese em que se autoriza a tributação na fonte pelo Brasil (inciso I do art. 1º do ADI RFB nº 5/2014) — o que ocorre na maioria dos tratados assinados pelo Brasil (como França, Espanha, Canadá, Alemanha, etc.); ou</li>
+          <li>o serviço enquadrar-se no artigo de <strong>profissões independentes (Artigo 14 dos tratados)</strong>, ligado à qualificação técnica de pessoa física ou grupo de pessoas (inciso II do art. 1º do ADI RFB nº 5/2014).</li>
         </ul>
-        <h2>4. Roteiro de estudo</h2>
-        <ol>
-          <li>Classifique cada remessa (serviço técnico, assistência, royalties, lucro) e o país do beneficiário (com/sem tratado; paraíso fiscal).</li>
-          <li>Verifique o dispositivo do tratado aplicável (lucros × royalties) e a documentação do contrato.</li>
-          <li>Quantifique IRRF (e CIDE, se aplicável) recolhido nos últimos 5 anos sob a equiparação questionada.</li>
-          <li>Acompanhe o Tema 1.287 para a definição vinculante antes de mudar a política de retenção.</li>
-        </ol>
+        <p><em>Ponto central da tese judicial:</em> Mesmo nos tratados cujo protocolo equipara “serviços técnicos” a <em>royalties</em> (Artigo 12), os contribuintes sustentam que <strong>serviços comuns/administrativos</strong> (que não são técnicos nem envolvem transferência de tecnologia ou <em>know-how</em>) e mesmo serviços técnicos puros (sem transferência de tecnologia) devem permanecer sob a proteção exclusiva do <strong>Artigo 7º</strong>.</p>
+        <h3>Tese 2: Tema Repetitivo 1.287 do STJ</h3>
+        <p>Refere-se à afetação da controvérsia pela Primeira Seção do Superior Tribunal de Justiça (STJ) ao rito dos recursos repetitivos, nos termos dos <strong>arts. 1.036 a 1.041 do Código de Processo Civil (Lei nº 13.105/2015 — CPC)</strong> e do <strong>art. 256-I do Regimento Interno do STJ (RISTJ)</strong>:</p>
+        <p><strong>Processos paradigmas:</strong> REsp 2.060.432/RS, REsp 2.133.370/SP e REsp 2.133.454/SP (afetados em outubro de 2024, sob relatoria do Ministro Teodoro Silva Santos).</p>
+        <p><strong>Questão submetida a julgamento:</strong> Definir a legalidade da incidência do IRRF sobre os recursos remetidos ao exterior para pagamento de serviços prestados, sem transferência de tecnologia, por empresas domiciliadas em países com os quais o Brasil tenha celebrado tratado internacional para evitar a bitributação.</p>
+        <p><strong>Efeito jurídico:</strong> A tese que vier a ser fixada no <strong>Tema 1.287/STJ</strong> terá efeito vinculante para todo o Poder Judiciário nacional (instâncias ordinárias e tribunais regionais federais), conforme o <strong>art. 927, inciso III, do CPC</strong>, consolidando se prevalece o Artigo 7º (não incidência no Brasil) mesmo diante das cláusulas de protocolo que remetem ao Artigo 12 (<em>royalties</em>) ou diante de serviços técnicos sem transferência de tecnologia.</p>
+        <p><strong>Situação até o fechamento desta página:</strong> o julgamento está em curso e o relator votou pela <strong>incidência</strong>, sem tese final publicada — aguarde a tese para uniformizar condutas. Historicamente, as turmas divergiram: ora afastavam a equiparação a royalties (sem transferência de tecnologia + tratado com cláusula de lucros), ora a mantinham.</p>
+
+        <h2>4. Análise da Oportunidade</h2>
+        <p><em>“Discutir IRRF em pagamentos ao exterior por serviços sem transferência de tecnologia em países com tratado.”</em></p>
+        <p>A oportunidade possui dupla dimensão (preventiva e recuperatória), ancorada no direito à restituição do indébito tributário previsto no <strong>art. 165, inciso I, do CTN</strong> (pagamento indevido ou maior que o devido):</p>
+        <p><strong>Redução de custo futuro (Cessação da retenção):</strong> Afastar a retenção de 15% ou 25% nas remessas futuras. Na prática comercial internacional, é comum o contrato prever cláusula de <em>gross-up</em> (em que o contratante brasileiro assume o ônus financeiro do imposto para que o prestador estrangeiro receba o valor líquido integral), fazendo com que o IRRF represente custo direto da empresa brasileira.</p>
+        <p><strong>Recuperação do passado (Repetição de indébito / Compensação):</strong> Reaver os valores recolhidos indevidamente nos <strong>últimos 5 (cinco) anos</strong> anteriores ao ajuizamento da ação, respeitado o prazo prescricional do <strong>art. 168, inciso I, do CTN</strong> (combinado com o <strong>art. 3º da Lei Complementar nº 118/2005</strong>), com atualização pela taxa SELIC (<strong>art. 39, § 4º, da Lei nº 9.250/1995</strong>). O ajuizamento antes do julgamento definitivo do Tema 1.287 busca resguardar o contribuinte contra eventual <strong>modulação de efeitos</strong> (prevista no <strong>art. 927, § 3º, do CPC</strong>).</p>
+        <p><strong>Cuidados:</strong></p>
+        <ul>
+          <li><strong>CIDE-Remessas (Lei nº 10.168/2000):</strong> contribuição distinta do IRRF (10% sobre remessas técnicas/royalties) — não confundir os dois tributos.</li>
+          <li><strong>Tratados e soluções de consulta:</strong> entendimentos recentes da RFB passaram a reconhecer a relevância dos tratados na qualificação — confira as soluções de consulta vigentes para o seu contrato-tipo antes de reter ou deixar de reter.</li>
+        </ul>
+
+        <h2>5. Análise do Plano de Ação (Passo a Passo Operacional)</h2>
+        <h3>Etapa 1: Levantar contratos internacionais, <em>invoices</em> e comprovantes de remessa</h3>
+        <p><strong>Objetivo jurídico:</strong> Comprovar a materialidade do fato gerador, a relação contratual, a efetiva prestação do serviço no exterior (sem estabelecimento permanente no Brasil) e o recolhimento do tributo.</p>
+        <p><strong>Dispositivos aplicáveis:</strong></p>
+        <ul>
+          <li><strong>Art. 373, inciso I, do CPC</strong> (ônus da prova do fato constitutivo do direito do autor).</li>
+          <li><strong>Art. 165, inciso I, do CTN</strong> (necessidade de comprovação do recolhimento indevido para restituição).</li>
+        </ul>
+        <p><strong>Documentação exigida na prática probatória:</strong> contratos traduzidos (observando o <strong>art. 192, parágrafo único, do CPC</strong> — tradução juramentada para juntada em juízo), <em>invoices</em> (faturas comerciais), contratos de câmbio, comprovantes de envio bancário (SWIFT) e os <strong>DARFs recolhidos sob os códigos específicos de remessa ao exterior (ex.: códigos 0422 ou 0473, conforme a natureza do rendimento)</strong>.</p>
+        <h3>Etapa 2: Identificar país beneficiário e tratado aplicável</h3>
+        <p><strong>Objetivo jurídico:</strong> Verificar se o país de domicílio fiscal do prestador possui Acordo para Evitar a Dupla Tributação (ADT) vigente e internalizado no ordenamento brasileiro, bem como analisar a redação exata de seus artigos e protocolos.</p>
+        <p><strong>Dispositivos aplicáveis:</strong></p>
+        <ul>
+          <li><strong>Art. 98 do CTN</strong> (prevalência do tratado internacional sobre a lei interna).</li>
+          <li><strong>Art. 84, inciso VIII, e art. 49, inciso I, da Constituição Federal de 1988</strong> (processo de celebração, aprovação pelo Congresso Nacional via Decreto Legislativo e promulgação interna via Decreto Presidencial).</li>
+          <li><strong>Regra de Residência Fiscal (Artigo 4º dos Tratados) e Estabelecimento Permanente (Artigo 5º dos Tratados):</strong> É indispensável obter o Certificado de Residência Fiscal emitido pela autoridade tributária do país estrangeiro (exigência formal da Receita Federal para fruição de benefícios de tratados, conforme disciplinado pelas normas da RFB, a exemplo da <strong>IN RFB nº 1.455/2014</strong> e atos correlatos) e confirmar que a empresa estrangeira não atua por meio de filial ou escritório fixo no Brasil (Artigo 5º).</li>
+          <li><strong>Checagem do Protocolo do Tratado:</strong> Conferir se o acordo específico (ex.: Decreto nº 70.506/1972 — França; Decreto nº 76.975/1976 — Espanha; Decreto nº 92.318/1986 — Canadá; etc.) possui cláusula de protocolo estendendo o <strong>Artigo 12 (<em>royalties</em>)</strong> aos serviços técnicos e de assistência técnica, pois isso define se a via administrativa (ADI RFB nº 5/2014) já resolve o caso ou se a via judicial (Tema 1.287/STJ) é obrigatória.</li>
+        </ul>
+        <h3>Etapa 3: Classificar a natureza do serviço</h3>
+        <p><strong>Objetivo jurídico:</strong> Distinguir se a operação envolve (a) transferência de tecnologia/<em>know-how</em>, (b) serviço técnico ou assistência técnica sem transferência de tecnologia, ou (c) serviço comum/administrativo sem caráter técnico.</p>
+        <p><strong>Dispositivos aplicáveis:</strong></p>
+        <ul>
+          <li><strong>Art. 17, inciso II, da Instrução Normativa RFB nº 1.455/2014:</strong> Define conceitualmente para o Fisco o que é <em>serviço técnico</em> (execução de obra ou serviço que dependa de conhecimentos técnicos especializados, independentemente de transferência de tecnologia) e <em>assistência técnica</em> (assessoria permanente vinculada a processo ou fórmula).</li>
+          <li><strong>Art. 211 da Lei nº 9.279/1996 (Lei da Propriedade Industrial — LPI)</strong> e <strong>Ato Declaratório Interpretativo RFB nº 5/2014</strong> (art. 1º, parágrafo único / critérios do INPI): Contratos que envolvem efetiva transferência de tecnologia ou fornecimento de <em>know-how</em> estão sujeitos à averbação/registro no <strong>INPI (Instituto Nacional da Propriedade Industrial)</strong> e no <strong>BACEN</strong>. Se houver averbação no INPI, há transferência de tecnologia e a tese do Tema 1.287 <strong>não se aplica (incide a regra de <em>royalties</em> do Artigo 12 do tratado)</strong>.</li>
+          <li><strong>Distinção entre Art. 7º e Art. 14 dos Tratados:</strong> Verificar se o serviço é prestado por pessoa jurídica (empresarial, <strong>Artigo 7º</strong>) ou por profissional autônomo/pessoa física (profissões independentes, <strong>Artigo 14</strong>), conforme os incisos II e III do <strong>art. 1º do ADI RFB nº 5/2014</strong>.</li>
+        </ul>
+        <h3>Etapa 4: Calcular IRRF recolhido e avaliar ação ou consulta estratégica</h3>
+        <p><strong>Objetivo jurídico:</strong> Quantificar o passivo/crédito tributário e escolher a via jurídica mais segura e eficiente conforme o risco fiscal e o tratado envolvido.</p>
+        <p><strong>Dispositivos aplicáveis:</strong></p>
+        <ul>
+          <li><strong>Cálculo do crédito:</strong> Apuração dos valores pagos nos últimos 60 meses (<strong>art. 168, inciso I, do CTN</strong>), observando a base de cálculo (incluindo o reajustamento da base quando houver <em>gross-up</em>, previsto no <strong>art. 786 do RIR/2018 — Decreto nº 9.580/2018</strong>) e atualização pela SELIC (<strong>art. 39, § 4º, da Lei nº 9.250/1995</strong>).</li>
+          <li><strong>Via 1 — Ação Judicial (Mandado de Segurança ou Ação Ordinária/Declaratória c/c Repetição de Indébito):</strong></li>
+        </ul>
+        <p><strong>Mandado de Segurança:</strong> Regido pela <strong>Lei nº 12.016/2009</strong> e pelo <strong>art. 5º, inciso LXIX, da CF/1988</strong>, indicado para cessar imediatamente a retenção futura e assegurar o direito à compensação administrativa após o trânsito em julgado (<strong>art. 170-A do CTN</strong> e <strong>Súmula 213 do STJ</strong>), sem risco de condenação em honorários sucumbenciais (<strong>art. 25 da Lei nº 12.016/2009</strong>).</p>
+        <p><strong>Ação Ordinária:</strong> Regida pelo procedimento comum do <strong>CPC (art. 318 e seguintes)</strong>, permite dilação probatória ampla (perícia contábil/técnica sobre os contratos) e a opção pela restituição via precatório/RPV ou compensação.</p>
+        <p><em>Nota processual:</em> Ao ajuizar a ação, o processo ficará sobrestado aguardando o julgamento do <strong>Tema 1.287/STJ (art. 1.037, inciso II, do CPC)</strong>, mas a data de protocolo interrompe a prescrição quinquenal (<strong>art. 168, inciso I, do CTN e art. 240, § 1º, do CPC</strong>).</p>
+        <p><strong>Via 2 — Consulta Estratégica (Solução de Consulta à Receita Federal):</strong> Regida pelos <strong>arts. 48 a 50 da Lei nº 9.430/1996</strong>, pelo <strong>Decreto nº 70.235/1972 (arts. 46 a 58)</strong> e pela <strong>Instrução Normativa RFB nº 2.058/2021</strong>.</p>
+        <p><em>Uso estratégico:</em> Recomendada apenas quando o tratado aplicável <strong>não possui protocolo equiparando serviços técnicos a <em>royalties</em></strong> (ex.: tratados que seguem estritamente o Artigo 7º sem ressalva no protocolo) ou quando a dúvida recai sobre o enquadramento fático do serviço à luz do <strong>ADI RFB nº 5/2014</strong>. Se o tratado contiver a cláusula de protocolo remetendo ao Artigo 12 (<em>royalties</em>), a Receita Federal responderá de forma desfavorável ao contribuinte com base no inciso I do art. 1º do ADI RFB nº 5/2014, tornando a via judicial o único caminho viável.</p>
+
+        <h2>6. Quadro-Resumo para Estudo</h2>
+        <div class="table-wrap" role="region" aria-label="Tabela: quadro-resumo para estudo" tabindex="0">
+          <table>
+            <caption>Quadro-resumo do IRRF sobre remessas ao exterior por serviços</caption>
+            <thead>
+              <tr><th scope="col">Elemento do Texto</th><th scope="col">Problema / Objetivo</th><th scope="col">Principais Dispositivos Legais e Normativos</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Incidência na fonte</td><td>Regra interna que exige retenção de IRRF nas remessas ao exterior</td><td>Art. 7º da Lei nº 9.779/1999; Arts. 741, I, 765 e 786 do RIR/2018 (Decreto nº 9.580/2018)</td></tr>
+              <tr><td>Tese 1 (Ilegalidade)</td><td>Prevalência do tratado e tributação exclusiva no país de destino</td><td>Art. 98 do CTN; Art. 7º (Lucros das Empresas) vs. Arts. 12 e 21/22 dos Tratados; ADI RFB nº 5/2014</td></tr>
+              <tr><td>Tese 2 (Tema 1.287)</td><td>Uniformização vinculante da controvérsia no STJ</td><td>Arts. 927, III, e 1.036 a 1.041 do CPC; REsp 2.060.432/RS, 2.133.370/SP e 2.133.454/SP</td></tr>
+              <tr><td>Oportunidade</td><td>Cessar retenções futuras e recuperar últimos 5 anos pagos</td><td>Arts. 165, I, 168, I, e 170-A do CTN; Art. 39, § 4º, da Lei nº 9.250/1995; Art. 927, § 3º, do CPC</td></tr>
+              <tr><td>Classificação do Serviço</td><td>Separar serviço puro de transferência de tecnologia/know-how</td><td>Art. 17, II, da IN RFB nº 1.455/2014; Art. 211 da Lei nº 9.279/1996 (LPI); ADI RFB nº 5/2014</td></tr>
+              <tr><td>Ação vs. Consulta</td><td>Escolha da via contenciosa judicial ou administrativa</td><td>Lei nº 12.016/2009 (MS); Art. 318 do CPC; Arts. 48-50 da Lei nº 9.430/1996; IN RFB nº 2.058/2021</td></tr>
+            </tbody>
+          </table>
+        </div>
 
         <h2>Fontes oficiais para aprofundar</h2>
         <ul>
           <li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Código Tributário Nacional (Lei nº 5.172/1966) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp118.htm" target="_blank" rel="noopener">Lei Complementar nº 118/2005 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9779.htm" target="_blank" rel="noopener">Lei nº 9.779/1999 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l10168.htm" target="_blank" rel="noopener">Lei nº 10.168/2000 (CIDE-Remessas) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9279.htm" target="_blank" rel="noopener">Lei nº 9.279/1996 (Propriedade Industrial) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9250.htm" target="_blank" rel="noopener">Lei nº 9.250/1995 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9430.htm" target="_blank" rel="noopener">Lei nº 9.430/1996 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm" target="_blank" rel="noopener">Código de Processo Civil (Lei nº 13.105/2015) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm" target="_blank" rel="noopener">Lei nº 12.016/2009 (Mandado de Segurança) — texto oficial (Planalto)</a></li>
         </ul>
         <p class="footer-detail">Este material tem caráter informativo e não substitui aconselhamento jurídico individualizado. Percentuais e vigências devem ser confirmados no texto consolidado vigente (LC 224/2025 com alterações posteriores) e na regulamentação da RFB aplicável ao seu caso.</p>
       </article>
