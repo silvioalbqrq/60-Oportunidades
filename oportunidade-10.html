@@ -34,6 +34,8 @@
     .article td { padding: 0.75rem 1rem; color: var(--text-muted); border-bottom: 1px solid rgba(255, 255, 255, 0.05); vertical-align: top; }
     .article tr:last-child td { border-bottom: none; }
     .article td strong { color: var(--white); }
+    .article .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; border-radius: var(--radius); }
+    .article .table-wrap table { margin: 0; min-width: 560px; }
     .highlight-box { background: var(--bg-card); border: 1px solid rgba(212, 168, 75, 0.22); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.15rem 1.35rem; margin: 1.5rem 0; }
     .highlight-box p { margin-bottom: 0.5rem; }
     .highlight-box p:last-child { margin-bottom: 0; }
@@ -76,35 +78,98 @@
       </header>
       <article class="article">
         <h2>1. O que mudou em 2026</h2>
-O diferencial de alíquotas (DIFAL) é a parcela do ICMS interestadual destinada ao estado de destino nas vendas a consumidor final não contribuinte — é ICMS, apenas repartido entre estados. Em <strong>20/08/2026</strong>, a Primeira Seção do STJ firmou no <strong>Tema 1.372</strong> (REsps 2.174.178/SC, 2.181.166/SP e 2.191.532/ES, rel. Min. Gurgel de Faria) que o <strong>ICMS-DIFAL não compõe a base de cálculo do PIS e da COFINS</strong>, em linha com o Tema 69 do STF (ICMS próprio) e o Tema 1.125 (ICMS-ST).
-        <h2>2. Dispositivos para verificar</h2>
-        <table>
-          <thead><tr><th scope="col">Fonte</th><th scope="col">Relevância</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Tema 1.372/STJ (2026)</strong></td><td>Tese vinculante em repetitivos: DIFAL fora da base do PIS/COFINS.</td></tr>
-            <tr><td><strong>Modulação do Tema 1.372</strong></td><td>Efeitos a partir de <strong>15/03/2017</strong> (data do Tema 69), ressalvadas ações judiciais e procedimentos administrativos em curso naquela data — espelhando a modulação do STF.</td></tr>
-            <tr><td><strong>CF, art. 155, §2º, VII e VIII</strong></td><td>Base constitucional do DIFAL nas operações interestaduais a consumidor final.</td></tr>
-            <tr><td><strong>CF, art. 195, I, “b”</strong></td><td>Materialidade de receita/faturamento que sustenta a exclusão.</td></tr>
-          </tbody>
-        </table>
-        <h2>3. Consequência prática da modulação</h2>
+        <p>O diferencial de alíquotas (DIFAL) é a parcela do ICMS interestadual destinada ao estado de destino nas vendas a consumidor final não contribuinte — é ICMS, apenas repartido entre estados. Em <strong>20/08/2026</strong>, a Primeira Seção do STJ firmou no <strong>Tema 1.372</strong> (REsps 2.174.178/SC, 2.181.166/SP e 2.191.532/ES, rel. Min. Gurgel de Faria) que o <strong>ICMS-DIFAL não compõe a base de cálculo do PIS e da COFINS</strong>, em linha com o Tema 69 do STF (ICMS próprio) e o Tema 1.125 (ICMS-ST).</p>
+        <p>A seguir, a análise didática e detalhada do texto apresentado, estruturada tópico por tópico com os respectivos fundamentos constitucionais, legais e jurisprudenciais, sem extrapolação do conteúdo ou criação de premissas não previstas no ordenamento.</p>
+
+        <h2>2. Objeto Central: Exclusão do ICMS-DIFAL da Base de Cálculo do PIS e da COFINS</h2>
+        <p><strong>Conceito do Tributo Excluído (ICMS-DIFAL):</strong> O Diferencial de Alíquotas do ICMS é a parcela do imposto estadual devida nas operações e prestações interestaduais que destinem bens e serviços a consumidor final (contribuinte ou não do imposto), correspondendo à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual.</p>
+        <p><strong>Fundamento Constitucional:</strong> <strong>art. 155, § 2º, incisos VII e VIII, da Constituição Federal de 1988 (CF/88)</strong> (com redação dada pela Emenda Constitucional nº 87/2015).</p>
+        <p><strong>Fundamento Legal:</strong> <strong>art. 11, inciso V, e art. 13, § 1º, inciso I, da Lei Complementar nº 87/1996 (Lei Kandir)</strong> (incluídos pela Lei Complementar nº 190/2022).</p>
+        <p><strong>Base de Cálculo do PIS e da COFINS (Receita Bruta / Faturamento):</strong> As contribuições sociais ao PIS e à COFINS incidem sobre a receita ou o faturamento da pessoa jurídica.</p>
+        <p><strong>Fundamento Constitucional:</strong> <strong>art. 195, inciso I, alínea “b”, da CF/88</strong> (e <strong>art. 239 da CF/88 quanto ao PIS</strong>).</p>
+        <p><strong>Fundamento Legal:</strong> <strong>art. 1º das Leis nº 10.637/2002 (PIS não cumulativo) e nº 10.833/2003 (COFINS não cumulativa); art. 2º e art. 3º da Lei nº 9.718/1998 (regime cumulativo); e art. 12 do Decreto-Lei nº 1.598/1977 (conceito de receita bruta)</strong>.</p>
+        <p><strong>Razão Jurídica da Exclusão:</strong> O valor destacado a título de ICMS-DIFAL na operação de venda não representa ingresso definitivo de riqueza no patrimônio do contribuinte (receita ou faturamento). Trata-se de ônus fiscal que apenas transita pela contabilidade da empresa para ser repassado aos cofres públicos estaduais, não preenchendo a hipótese de incidência tributária das contribuições federais (conceito de receita/faturamento protegido pelo <strong>art. 110 do Código Tributário Nacional — CTN, Lei nº 5.172/1966</strong>, que proíbe a lei tributária de alterar a definição, o conteúdo e o alcance de institutos de direito privado utilizados pela Constituição para definir competências).</p>
+
+        <h2>3. Análise das Teses Mencionadas no Texto</h2>
+        <h3>A) “Mesma lógica do Tema 69/STF e do Tema 1.125/STJ aplicada ao DIFAL”</h3>
+        <p><strong>Tema 69 de Repercussão Geral do STF (RE 574.706/PR):</strong></p>
+        <p><strong>Tese firmada:</strong> <em>“O ICMS não compõe a base de cálculo para a incidência do PIS e da COFINS.”</em></p>
+        <p><strong>Dispositivo analítico:</strong> Interpretou o <strong>art. 195, I, “b”, da CF/88</strong>, fixando que o imposto estadual destacado na nota fiscal constitui mero ingresso de caixa destinado ao Estado, e não faturamento próprio da empresa. Teve seus efeitos modulados (com base no <strong>art. 27 da Lei nº 9.868/1999</strong>) para produzir efeitos a partir de 15/03/2017, ressalvadas as ações judiciais e administrativas protocoladas até essa data.</p>
+        <p><strong>Tema Repetitivo 1.125 do STJ (REsp 1.896.678/RS e REsp 1.958.265/SP):</strong></p>
+        <p><strong>Tese firmada:</strong> <em>“O ICMS-ST não compõe a base de cálculo da Contribuição ao PIS e da COFINS devidas pelo contribuinte substituído no regime de substituição tributária progressiva.”</em></p>
+        <p><strong>Dispositivo analítico:</strong> Julgado sob o rito dos recursos repetitivos (<strong>arts. 1.036 a 1.041 do Código de Processo Civil — CPC, Lei nº 13.105/2015</strong>). O STJ aplicou a <em>ratio decidendi</em> (razão de decidir) do Tema 69/STF à luz do <strong>art. 1º das Leis nº 10.637/2002 e nº 10.833/2003</strong> e do <strong>art. 12 do Decreto-Lei nº 1.598/1977</strong>, concluindo que qualquer modalidade de ICMS que não se incorpore ao patrimônio do contribuinte deve ser excluída da base de cálculo das contribuições federais.</p>
+        <p><strong>Transposição para o DIFAL:</strong> Como o ICMS-DIFAL possui a mesma natureza jurídica do ICMS próprio (Tema 69) e do ICMS-ST (Tema 1.125) — sendo apenas uma sistemática de repartição de receita tributária entre o Estado de origem e o Estado de destino (<strong>art. 155, § 2º, VII, da CF/88</strong>) —, aplica-se a mesma lógica jurídica de exclusão.</p>
+        <h3>B) “Tema Repetitivo 1.372 (aguardando julgamento)” — Atualização Processual</h3>
+        <p><strong>Nota de Atualização:</strong> O texto base foi redigido enquanto o <strong>Tema Repetitivo 1.372 do STJ (REsp 2.174.178, REsp 2.181.166 e REsp 2.191.532)</strong> estava pendente de decisão. Contudo, a Primeira Seção do STJ julgou o mérito desse tema em agosto de 2026, fixando a seguinte tese vinculante:</p>
+        <p><strong>Tese firmada (Tema 1.372/STJ):</strong> <em>“O ICMS-DIFAL (Diferencial de Alíquotas do Imposto sobre a Circulação de Mercadorias e Serviços) não compõe a base de cálculo da Contribuição ao PIS e da COFINS.”</em></p>
+        <p><strong>Dispositivos aplicados:</strong> <strong>arts. 1.036 e 927, inciso III e § 3º, do CPC/2015</strong> (precedente vinculante e modulação de efeitos por segurança jurídica), combinados com o <strong>art. 1º das Leis nº 10.637/2002 e nº 10.833/2003</strong>.</p>
+        <p><strong>Consequência prática da modulação do Tema 1.372:</strong></p>
         <ul>
           <li>Valores recolhidos <strong>a partir de 15/03/2017</strong>: exclusão direta na apuração, observadas as ressalvas.</li>
           <li>Períodos anteriores <strong>com ação/procedimento em curso em 15/03/2017</strong>: preservados conforme a ressalva.</li>
-          <li>Períodos anteriores <strong>sem discussão iniciada</strong>: em regra, não recuperáveis — confirme prescrição e marcos interrompendo-a antes de quantificar.</li>
+          <li>Períodos anteriores <strong>sem discussão iniciada</strong>: em regra, não recuperáveis — confirme prescrição e marcos interruptivos antes de quantificar.</li>
         </ul>
-        <h2>4. Roteiro de estudo e recuperação</h2>
-        <ol>
-          <li>Mapeie operações interestaduais a consumidor final com DIFAL recolhido (próprio e, quando aplicável, por responsabilidade).</li>
-          <li>Separe o DIFAL da base declarada de PIS/COFINS por período, antes e depois de 15/03/2017.</li>
-          <li>Verifique se havia ação ou procedimento administrativo em curso em 15/03/2017 para fins da ressalva.</li>
-          <li>Quantifique a recuperação dos últimos 5 anos e ajuste a escrituração futura.</li>
-        </ol>
+
+        <h2>4. Oportunidade: “Aplicar a lógica da exclusão do ICMS também ao DIFAL”</h2>
+        <p><strong>Economia Tributária Prospectiva (Para o Futuro):</strong> Redução imediata da carga tributária mensal de PIS (alíquotas de <strong>0,65% no regime cumulativo</strong> ou <strong>1,65% no não cumulativo</strong>) e COFINS (alíquotas de <strong>3% no regime cumulativo</strong> ou <strong>7,6% no não cumulativo</strong>) incidentes sobre o montante destacado de ICMS-DIFAL nas operações interestaduais destinadas a consumidores finais.</p>
+        <p><strong>Base Legal das Alíquotas:</strong> <strong>art. 2º da Lei nº 10.637/2002</strong> e <strong>art. 2º da Lei nº 10.833/2003</strong> (regime não cumulativo); <strong>art. 8º da Lei nº 9.715/1998</strong> e <strong>art. 8º da Lei nº 9.718/1998</strong> (regime cumulativo).</p>
+        <p><strong>Recuperação de Indébito Tributário (Passado):</strong> Direito à restituição ou compensação dos valores de PIS e COFINS recolhidos indevidamente sobre a parcela do ICMS-DIFAL nos últimos 5 (cinco) anos, corrigidos pela taxa SELIC.</p>
+        <p><strong>Base Legal da Repetição e Prescrição:</strong> <strong>art. 165, inciso I</strong> (direito à restituição por pagamento indevido ou a maior) e <strong>art. 168, inciso I, do CTN</strong> (prazo extintivo/prescricional de 5 anos contados da data da extinção do crédito tributário).</p>
+        <p><strong>Base Legal da Atualização (SELIC):</strong> <strong>art. 39, § 4º, da Lei nº 9.250/1995</strong>.</p>
+
+        <h2>5. Plano de Ação Detalhado (Etapas Operacionais e Jurídicas)</h2>
+        <div class="table-wrap" role="region" aria-label="Tabela: plano de ação em quatro etapas" tabindex="0">
+          <table>
+            <caption>Plano de ação detalhado para exclusão do ICMS-DIFAL da base do PIS/COFINS</caption>
+            <thead>
+              <tr><th scope="col">Etapa do Plano</th><th scope="col">Procedimento Técnico e Documental</th><th scope="col">Dispositivo Legal / Normativo Aplicável</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1. Mapear operações interestaduais com DIFAL</td>
+                <td>Identificar todas as saídas interestaduais destinadas a consumidores finais (contribuintes ou não do ICMS) sujeitas ao recolhimento do DIFAL, segregando operações por Estado de destino e regime de apuração.</td>
+                <td>art. 155, § 2º, VII e VIII, da CF/88; art. 11, V, e art. 13, § 1º, I, da LC nº 87/1996; Convênio ICMS nº 236/2021 (procedimentos operacionais).</td>
+              </tr>
+              <tr>
+                <td>2. Levantar notas fiscais e apurações de PIS/COFINS</td>
+                <td>Extrair os arquivos XML das Notas Fiscais Eletrônicas (NF-e, modelo 55) para identificar o valor exato destacado nos campos próprios do ICMS-DIFAL (vICMSUFDest), cruzando com os arquivos da Escrituração Fiscal Digital (EFD-Contribuições) e DCTF.</td>
+                <td>Ajuste SINIEF nº 07/2005 (normas da NF-e); Instrução Normativa RFB nº 1.252/2012 (EFD-Contribuições); art. 195 do CTN (guarda de documentos fiscais pelo prazo prescricional).</td>
+              </tr>
+              <tr>
+                <td>3. Calcular impacto retroativo</td>
+                <td>Apurar, mês a mês (nos últimos 60 meses, respeitando eventual modulação de efeitos), a diferença entre o PIS/COFINS recolhido e o valor devido após a exclusão do DIFAL, aplicando a taxa SELIC acumulada desde o mês seguinte ao pagamento indevido até a data da apuração.</td>
+                <td>art. 165, I, e art. 168, I, do CTN; art. 39, § 4º, da Lei nº 9.250/1995; art. 170 do CTN (compensação tributária).</td>
+              </tr>
+              <tr>
+                <td>4. Acompanhar Tema 1.372 e avaliar medida judicial</td>
+                <td>Verificar a publicação do acórdão, eventual oposição de embargos de declaração e os termos da modulação de efeitos do Tema 1.372/STJ. Avaliar o ajuizamento de Mandado de Segurança (para interromper a prescrição mensal e assegurar o direito à compensação) e, após o trânsito em julgado, habilitar o crédito na Receita Federal via PER/DCOMP.</td>
+                <td>art. 5º, LXIX, da CF/88 e Lei nº 12.016/2009 (Mandado de Segurança); art. 170-A do CTN (vedação à compensação antes do trânsito em julgado); art. 74 da Lei nº 9.430/1996 e IN RFB nº 2.055/2021 (procedimento de compensação/PER/DCOMP).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Pontos de Atenção para Estudo (Checklist de Revisão)</h2>
+        <ul>
+          <li><strong>Regime do Simples Nacional:</strong> A tese não se aplica às empresas optantes pelo Simples Nacional, pois o recolhimento unificado possui base de cálculo própria e regras específicas previstas na <strong>Lei Complementar nº 123/2006 (art. 18)</strong>.</li>
+          <li><strong>Critério do Valor Destacado:</strong> Assim como definido pelo STF nos embargos de declaração do Tema 69, o valor a ser excluído da base do PIS/COFINS é o <strong>ICMS-DIFAL destacado na nota fiscal</strong>, e não o valor efetivamente recolhido na guia (GNRE/DARE) após eventuais compensações de créditos na escrita fiscal.</li>
+          <li><strong>Trânsito em Julgado para Compensação:</strong> Para compensar tributos administrados pela Receita Federal decorrentes de ação judicial, é obrigatório aguardar o trânsito em julgado da decisão favorável, conforme exige expressamente o <strong>art. 170-A do CTN</strong>.</li>
+        </ul>
 
         <h2>Fontes oficiais para aprofundar</h2>
         <ul>
           <li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Código Tributário Nacional (Lei nº 5.172/1966) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm" target="_blank" rel="noopener">Decreto-Lei nº 1.598/1977 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9718.htm" target="_blank" rel="noopener">Lei 9.718/1998 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm" target="_blank" rel="noopener">Lei nº 10.637/2002 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l10833.htm" target="_blank" rel="noopener">Lei 10.833/2003 — texto oficial (Planalto)</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm" target="_blank" rel="noopener">LC 87/1996 (Lei Kandir) — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm" target="_blank" rel="noopener">Lei Complementar nº 190/2022 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm" target="_blank" rel="noopener">Lei nº 9.868/1999 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9250.htm" target="_blank" rel="noopener">Lei nº 9.250/1995 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9430.htm" target="_blank" rel="noopener">Lei nº 9.430/1996 — texto oficial (Planalto)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm" target="_blank" rel="noopener">Lei nº 12.016/2009 (Mandado de Segurança) — texto oficial (Planalto)</a></li>
           <li><a href="https://stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01102026-ICMS-Difal-nao-integra-base-de-calculo-do-PIS-e-da-Cofins--confirma-Primeira-Secao--colegiado-modula-efeitos-do.aspx" target="_blank" rel="noopener">STJ — notícia do repetitivo Tema 1.372 e sua modulação (01/10/2026)</a></li>
         </ul>
         <p class="footer-detail">Este material tem caráter informativo e não substitui aconselhamento jurídico individualizado. Confira sempre o texto vigente dos dispositivos citados e a jurisprudência atualizada antes de aplicar qualquer tese.</p>
